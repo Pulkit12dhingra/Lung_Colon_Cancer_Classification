@@ -1,0 +1,9 @@
+[project]
+name = "lung-colon-cancer-classification"
+version = "0.1.0"
+description = "Notebook maintenance checks for lung and colon image classification"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
